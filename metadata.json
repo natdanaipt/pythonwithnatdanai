@@ -1,0 +1,6 @@
+{
+  "name": "Python Programming Lesson",
+  "description": "บทเรียนออนไลน์การเขียนโปรแกรมไพทอน สำหรับนักศึกษาระดับประกาศนียบัตรวิชาชีพ (ปวช.) พร้อมระบบบันทึกความก้าวหน้าและแบบทดสอบ",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
